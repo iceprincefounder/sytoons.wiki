@@ -1,8 +1,6 @@
 Welcome to the sytoons wiki!
 ----
 
-//
-
 //Copyright 2017 Beijing ShengYing Film Animation Co.Ltd
 
 //
