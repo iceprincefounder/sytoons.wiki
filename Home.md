@@ -5,6 +5,8 @@ Welcome to the sytoons wiki!
 
 //Copyright 2017 Beijing ShengYing Film Animation Co.Ltd
 
+//Keep by Kevin Tsui
+
 //
 
 //   Licensed under the Apache License, Version 2.0 (the "License");
