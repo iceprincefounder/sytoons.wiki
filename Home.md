@@ -1,5 +1,6 @@
 Welcome to the sytoons wiki!
 ----
+![sytoons_logo](https://github.com/iceprincefounder/sytoons/blob/master/wiki/sytoons_logo.png)
 
 //Copyright 2017 Beijing ShengYing Film Animation Co.Ltd
 
