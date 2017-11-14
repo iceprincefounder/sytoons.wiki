@@ -1,6 +1,6 @@
 Welcome to the sytoons wiki!
 ----
-![sytoons_logo](https://github.com/iceprincefounder/sytoons/blob/master/wiki/sytoons_logo.png)
+![sytoons_logo](https://github.com/iceprincefounder/sytoons/blob/master/docs/images/sytoons_logo.png)
 
 
 Reference:
